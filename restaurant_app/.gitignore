@@ -1,0 +1,10 @@
+model/model.pkl
+model/tfidf.pkl
+model/tabular_cols.pkl
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+.env
+.DS_Store
